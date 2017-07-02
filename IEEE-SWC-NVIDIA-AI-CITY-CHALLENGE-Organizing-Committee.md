@@ -1,0 +1,1 @@
+IEEE SWC NVIDIA AI CITY CHALLENGE Organizing Committee
